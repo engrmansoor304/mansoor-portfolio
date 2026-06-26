@@ -7,7 +7,7 @@ const LINKS = [
   { icon: FaGithub, href: "https://github.com/engrmansoor304" },
   { icon: FaLinkedin, href: "https://linkedin.com/in/engrmansoor304" },
   { icon: SiHuggingface, href: "https://huggingface.co/Mansoorrr" },
-  { icon: FaEnvelope, href: "mailto:mansoora570@gmail.com" },
+  { icon: FaEnvelope, href: "mailto:engrmansoor304@gmail.com" },
 ];
 
 export default function Footer() {

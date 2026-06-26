@@ -196,7 +196,7 @@ export const EXPERIENCES: Experience[] = [
     id: 1,
     role: "Flutter App Developer Intern",
     company: "LEMDA",
-    period: "2024",
+    period: "Sep 2024 – Nov 2024",
     description: [
       "Developed cross-platform mobile applications using Flutter and Dart",
       "Integrated Firebase backend for authentication, Firestore database, and cloud storage",

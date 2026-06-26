@@ -8,10 +8,10 @@ import AnimatedCounter from "@/components/ui/AnimatedCounter";
 const GITHUB_USERNAME = "engrmansoor304";
 
 const STATS_ITEMS = [
-  { label: "Repositories", end: 20, suffix: "+" },
-  { label: "Commits (2024)", end: 300, suffix: "+" },
-  { label: "Stars Earned", end: 15, suffix: "+" },
-  { label: "Contributions", end: 500, suffix: "+" },
+  { label: "Repositories", end: 12, suffix: "+" },
+  { label: "Commits (2024)", end: 150, suffix: "+" },
+  { label: "Stars Earned", end: 8, suffix: "+" },
+  { label: "Contributions", end: 200, suffix: "+" },
 ];
 
 export default function GitHub() {
