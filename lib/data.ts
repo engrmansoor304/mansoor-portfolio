@@ -215,7 +215,7 @@ export const EDUCATION: Education[] = [
     degree: "BS Artificial Intelligence",
     institution: "University of Management & Technology (UMT)",
     period: "2023 – 2027",
-    cgpa: "3.7/ 4.0",
+    cgpa: "",
     description:
       "Pursuing a comprehensive degree in AI with coursework spanning Deep Learning, Computer Vision, Data Mining, Data Visualization, Statistics, and Software Engineering. Active in AI research projects and lab assignments.",
     color: "#6366f1",
