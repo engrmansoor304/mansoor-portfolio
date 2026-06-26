@@ -41,20 +41,18 @@ export default function Education() {
                     <h3 className="text-white font-black text-2xl">{edu.degree}</h3>
                     <p className="text-indigo-400 font-semibold text-lg">{edu.institution}</p>
                   </div>
-                  <div className="text-right">
-                    <div
-                      className="px-4 py-1.5 rounded-full text-xs font-mono mb-2"
-                      style={{
-                        color: edu.color,
-                        backgroundColor: `${edu.color}15`,
-                        border: `1px solid ${edu.color}30`,
-                      }}
-                    >
-                      {edu.period}
-                    </div>
-                    <div className="text-2xl font-black text-gradient">{edu.cgpa}</div>
-                    <div className="text-slate-500 text-xs">CGPA</div>
+                  <div>
+                  <div
+                    className="px-4 py-1.5 rounded-full text-xs font-mono"
+                    style={{
+                      color: edu.color,
+                      backgroundColor: `${edu.color}15`,
+                      border: `1px solid ${edu.color}30`,
+                    }}
+                  >
+                    {edu.period}
                   </div>
+                </div>
                 </div>
 
                 <p className="text-slate-400 leading-relaxed">{edu.description}</p>
